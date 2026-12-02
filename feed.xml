@@ -5,8 +5,16 @@
     <link>https://juliusdarang.com</link>
     <description>Power Systems Engineer · Writing about systems, AI, and building a meaningful technical career.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Sep 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://juliusdarang.com/feed.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>How I Built a Small Personal AI Setup with Hermes, Syncthing, and Obsidian</title>
+      <link>https://juliusdarang.com/blogs/small-personal-ai-setup-hermes-syncthing-obsidian.html</link>
+      <description>A practical, tested setup for using Hermes across a Mac and VPS, with a synced notes folder and an Android phone for Obsidian and SSH.</description>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <guid>https://juliusdarang.com/blogs/small-personal-ai-setup-hermes-syncthing-obsidian.html</guid>
+    </item>
 
     <item>
       <title>Inside the Visayas Grid Model: A Power Systems Engineering Guide</title>
