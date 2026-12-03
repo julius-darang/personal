@@ -17,6 +17,8 @@ That last part is easy to misunderstand. My phone is not running a third Hermes 
 
 ## The three-device layout
 
+![Three devices share selected Obsidian notes through Syncthing: Hermes runs on MacBook and VPS; Android uses Termux for SSH.](small-personal-ai-setup-diagram.svg)
+
 | Device | What runs there | What I use it for |
 |---|---|---|
 | MacBook | Hermes, Syncthing, Obsidian | Main workstation for coding and working with notes |
@@ -90,4 +92,4 @@ That is enough to make the phone useful: I can add a note when I am away from th
 - No private vault path, IP address, device ID, or credential is included.
 - Rechecked on 2026-12-02: Hermes's official Termux page documents stable and canary package channels but says the package is currently broken and a fix is in progress; Syncthing's contributions page lists Syncthing-Fork and BasicSync; Oracle's Always Free compute resources are limited to the tenancy's home region and capacity may be unavailable. Recheck these volatile details on publication day.
 - Julius confirmed that the Android client used is Syncthing-Fork.
-- The site uses the existing author portrait for social preview metadata; no custom diagram or image was added.
+- Added `small-personal-ai-setup-diagram.svg` to this draft and the article HTML. The writing index, feed, and sitemap were not changed.
